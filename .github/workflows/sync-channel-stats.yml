@@ -29,9 +29,18 @@ jobs:
       - name: Install dependencies
         run: pip install requests
 
+      - name: Сертификаты Минцифры
+        run: |
+          curl -fsSL https://gu-st.ru/content/lending/russian_trusted_root_ca_pem.crt -o /tmp/root.crt
+          curl -fsSL https://gu-st.ru/content/lending/russian_trusted_sub_ca_pem.crt -o /tmp/sub.crt
+          sudo cp /tmp/root.crt /usr/local/share/ca-certificates/russian_trusted_root_ca.crt
+          sudo cp /tmp/sub.crt /usr/local/share/ca-certificates/russian_trusted_sub_ca.crt
+          sudo update-ca-certificates
+
       - name: Fetch MAX channel stats
         working-directory: growth
         env:
+          REQUESTS_CA_BUNDLE: /etc/ssl/certs/ca-certificates.crt
           MAX_BOT_TOKEN: ${{ secrets.MAX_BOT_TOKEN }}
           MAX_CHANNEL_ID: ${{ secrets.MAX_CHANNEL_ID || '-71062363105923' }}
         run: |

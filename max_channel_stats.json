@@ -1,20 +1,27 @@
 {
   "channel_id": "-71062363105923",
-  "total_posts": 46,
-  "total_views": 884,
+  "total_posts": 47,
+  "total_views": 944,
   "posts": [
+    {
+      "url": "https://max.ru/channel_noroutine/AaIw8IcWXQw",
+      "timestamp": 1796117399318,
+      "datetime": "2026-12-01 09:29",
+      "views": 40,
+      "text": "🔄 Рабочие процессы в Яндекс Трекере: гайд по настройке\n\nРабочие процессы — это основа вашей команды. Без четких правил и структур задачи превращаются "
+    },
     {
       "url": "https://max.ru/channel_noroutine/AaIo8ecHKGY",
       "timestamp": 1795983271687,
       "datetime": "2026-11-29 20:14",
-      "views": 40,
+      "views": 43,
       "text": "Продолжаю тему: 🤖 Как самозанятому запустить своего бота в MAX: простая пошаговая инструкция в карточках \n\nХотите автоматизировать приём заявок, отвеч"
     },
     {
       "url": "https://max.ru/channel_noroutine/AaIORAW6Rq8",
       "timestamp": 1795535668666,
       "datetime": "2026-11-24 15:54",
-      "views": 75,
+      "views": 76,
       "text": "🤖 Как создать бота в Максе физическому лицу?\n\nРутина забирает много времени: заявки, ответы на частые вопросы, записи на услуги — всё это отнимает сил"
     },
     {
@@ -203,7 +210,7 @@
       "url": "https://max.ru/channel_noroutine/AaFfRuMTObM",
       "timestamp": 1792599843603,
       "datetime": "2026-10-21 16:24",
-      "views": 11,
+      "views": 12,
       "text": "🚀 No ! Routine — автоматизация рутины в digital и проектных командах\n\nЗдесь разбираю, как убрать ручные операции из работы: n8n, AI-агенты, скрипты, о"
     },
     {
@@ -259,7 +266,7 @@
       "url": "https://max.ru/channel_noroutine/AaFC3b7DFyg",
       "timestamp": 1792123190979,
       "datetime": "2026-10-16 03:59",
-      "views": 8,
+      "views": 9,
       "text": "🚀 5 трендов автоматизации в IT (октябрь 2026)\n\nПроблема: рутина съедает до 30% времени. Вместо фич мы сводим отчеты и отвечаем на одни и те же вопросы"
     },
     {
@@ -294,35 +301,35 @@
       "url": "https://max.ru/channel_noroutine/AZ1nzhZLVUM",
       "timestamp": 1775563052619,
       "datetime": "2026-04-07 11:57",
-      "views": 40,
+      "views": 43,
       "text": "https://rutube.ru/video/9717098d5b775538052c254cd4719b14/"
     },
     {
       "url": "https://max.ru/channel_noroutine/AZ0-R0B1Mzg",
       "timestamp": 1774866350197,
       "datetime": "2026-03-30 10:25",
-      "views": 35,
+      "views": 38,
       "text": "Тест"
     },
     {
       "url": "https://max.ru/channel_noroutine/AZ0-Q_IJC8U",
       "timestamp": 1774866133513,
       "datetime": "2026-03-30 10:22",
-      "views": 40,
+      "views": 43,
       "text": "Тест"
     },
     {
       "url": "https://max.ru/channel_noroutine/AZ06tkBgIn0",
       "timestamp": 1774806515808,
       "datetime": "2026-03-29 17:48",
-      "views": 46,
+      "views": 49,
       "text": "Привет! Как дела?"
     },
     {
       "url": "https://max.ru/channel_noroutine/AZ02WxBeANI",
       "timestamp": 1774733430878,
       "datetime": "2026-03-28 21:30",
-      "views": 32,
+      "views": 34,
       "text": "https://rutube.ru/video/266f4784cbc6956660f878a1aaa3b89a/?r=wd"
     }
   ]

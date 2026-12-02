@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-01T08:46:32+00:00",
+  "updated_at": "2026-12-02T01:38:45+00:00",
   "channels": {
     "telegram": {
       "subscribers": 17,
-      "total_views": 3151,
+      "total_views": 3159,
       "daily": [
         {
           "date": "2026-10-23",
@@ -193,16 +193,16 @@
           "new_views": 36,
           "posts": 125,
           "subscribers": 17
+        },
+        {
+          "date": "2026-12-02",
+          "total_views": 3159,
+          "new_views": 8,
+          "posts": 126,
+          "subscribers": 17
         }
       ],
       "posts": [
-        {
-          "id": "35",
-          "date": "2023-04-20",
-          "views": 61,
-          "text": "Как искать задачи в Яндекс Трекере?   https://telegra.ph/Kak-iskat-zadachi-v-YAndeks-Trekere-04-20    #менеджмент   #упр",
-          "url": "https://t.me/noroutine2026/35"
-        },
         {
           "id": "36",
           "date": "2023-05-18",
@@ -878,29 +878,36 @@
         {
           "id": "202",
           "date": "2026-11-23",
-          "views": 3,
+          "views": 4,
           "text": "📋   Чек-лист личной эффективности: проверьте себя   Личная эффективность — это не просто модное слово, а ключ к успеху в",
           "url": "https://t.me/noroutine2026/202"
         },
         {
           "id": "204",
           "date": "2026-11-24",
-          "views": 3,
+          "views": 5,
           "text": "🤖   Как создать бота в Максе физическому лицу?   Рутина забирает много времени: заявки, ответы на частые вопросы, записи",
           "url": "https://t.me/noroutine2026/204"
         },
         {
           "id": "205",
           "date": "2026-11-25",
-          "views": 2,
+          "views": 4,
           "text": "Привет&#33; Это Дима Ильенков из pmclub.  С 15 ноября открыт наш бесплатный курс «ИИ для руководителя: нанимаем нейросет",
           "url": "https://t.me/noroutine2026/205"
+        },
+        {
+          "id": "207",
+          "date": "2026-12-01",
+          "views": 3,
+          "text": "🔄   Рабочие процессы в Яндекс Трекере: гайд по настройке   Рабочие процессы — это основа вашей команды. Без четких прави",
+          "url": "https://t.me/noroutine2026/207"
         }
       ]
     },
     "max": {
       "subscribers": 88,
-      "total_views": 884,
+      "total_views": 944,
       "daily": [
         {
           "date": "2026-10-23",
@@ -1090,41 +1097,48 @@
           "new_views": 514,
           "posts": 46,
           "subscribers": 88
+        },
+        {
+          "date": "2026-12-02",
+          "total_views": 944,
+          "new_views": 60,
+          "posts": 47,
+          "subscribers": 88
         }
       ],
       "posts": [
         {
           "id": "mid.ffffbf5e8117157d019d365b105e00d2",
           "date": "2026-03-28",
-          "views": 32,
+          "views": 34,
           "text": "https://rutube.ru/video/266f4784cbc6956660f878a1aaa3b89a/?r=wd",
           "url": "https://max.ru/channel_noroutine/AZ02WxBeANI"
         },
         {
           "id": "mid.ffffbf5e8117157d019d3ab64060227d",
           "date": "2026-03-29",
-          "views": 46,
+          "views": 49,
           "text": "Привет! Как дела?",
           "url": "https://max.ru/channel_noroutine/AZ06tkBgIn0"
         },
         {
           "id": "mid.ffffbf5e8117157d019d3e4740753338",
           "date": "2026-03-30",
-          "views": 35,
+          "views": 38,
           "text": "Тест",
           "url": "https://max.ru/channel_noroutine/AZ0-R0B1Mzg"
         },
         {
           "id": "mid.ffffbf5e8117157d019d3e43f2090bc5",
           "date": "2026-03-30",
-          "views": 40,
+          "views": 43,
           "text": "Тест",
           "url": "https://max.ru/channel_noroutine/AZ0-Q_IJC8U"
         },
         {
           "id": "mid.ffffbf5e8117157d019d67ce164b5543",
           "date": "2026-04-07",
-          "views": 40,
+          "views": 43,
           "text": "https://rutube.ru/video/9717098d5b775538052c254cd4719b14/",
           "url": "https://max.ru/channel_noroutine/AZ1nzhZLVUM"
         },
@@ -1173,7 +1187,7 @@
         {
           "id": "mid.ffffbf5e8117157d01a142ddbec31728",
           "date": "2026-10-16",
-          "views": 8,
+          "views": 9,
           "text": "🚀 5 трендов автоматизации в IT (октябрь 2026)\n\nПроблема: рутина съедает до 30% времени. Вместо фич мы сводим отчеты и от",
           "url": "https://max.ru/channel_noroutine/AaFC3b7DFyg"
         },
@@ -1243,7 +1257,7 @@
         {
           "id": "mid.ffffbf5e8117157d01a15f46e31339b3",
           "date": "2026-10-21",
-          "views": 11,
+          "views": 12,
           "text": "🚀 No ! Routine — автоматизация рутины в digital и проектных командах\n\nЗдесь разбираю, как убрать ручные операции из рабо",
           "url": "https://max.ru/channel_noroutine/AaFfRuMTObM"
         },
@@ -1404,16 +1418,23 @@
         {
           "id": "mid.ffffbf5e8117157d01a20e4405ba46af",
           "date": "2026-11-24",
-          "views": 75,
+          "views": 76,
           "text": "🤖 Как создать бота в Максе физическому лицу?\n\nРутина забирает много времени: заявки, ответы на частые вопросы, записи на",
           "url": "https://max.ru/channel_noroutine/AaIORAW6Rq8"
         },
         {
           "id": "mid.ffffbf5e8117157d01a228f1e7072866",
           "date": "2026-11-29",
-          "views": 40,
+          "views": 43,
           "text": "Продолжаю тему: 🤖 Как самозанятому запустить своего бота в MAX: простая пошаговая инструкция в карточках \n\nХотите автома",
           "url": "https://max.ru/channel_noroutine/AaIo8ecHKGY"
+        },
+        {
+          "id": "mid.ffffbf5e8117157d01a230f087165d0c",
+          "date": "2026-12-01",
+          "views": 40,
+          "text": "🔄 Рабочие процессы в Яндекс Трекере: гайд по настройке\n\nРабочие процессы — это основа вашей команды. Без четких правил и",
+          "url": "https://max.ru/channel_noroutine/AaIw8IcWXQw"
         }
       ]
     }

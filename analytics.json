@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-02T01:38:45+00:00",
+  "updated_at": "2026-12-03T06:36:11+00:00",
   "channels": {
     "telegram": {
       "subscribers": 17,
-      "total_views": 3159,
+      "total_views": 3162,
       "daily": [
         {
           "date": "2026-10-23",
@@ -200,16 +200,16 @@
           "new_views": 8,
           "posts": 126,
           "subscribers": 17
+        },
+        {
+          "date": "2026-12-03",
+          "total_views": 3162,
+          "new_views": 3,
+          "posts": 127,
+          "subscribers": 17
         }
       ],
       "posts": [
-        {
-          "id": "36",
-          "date": "2023-05-18",
-          "views": 69,
-          "text": "Устали от рутинных действий в повседневной работе? Хотите автоматизировать рабочий процесс в вашей команде? В Yandex Tra",
-          "url": "https://t.me/noroutine2026/36"
-        },
         {
           "id": "37",
           "date": "2023-06-05",
@@ -902,12 +902,19 @@
           "views": 3,
           "text": "🔄   Рабочие процессы в Яндекс Трекере: гайд по настройке   Рабочие процессы — это основа вашей команды. Без четких прави",
           "url": "https://t.me/noroutine2026/207"
+        },
+        {
+          "id": "209",
+          "date": "2026-12-02",
+          "views": 3,
+          "text": "🔧   Плагины для Яндекс Трекера: расширяем возможности   Плагины для Яндекс Трекера — это то, что может значительно упрос",
+          "url": "https://t.me/noroutine2026/209"
         }
       ]
     },
     "max": {
       "subscribers": 88,
-      "total_views": 944,
+      "total_views": 1002,
       "daily": [
         {
           "date": "2026-10-23",
@@ -1104,48 +1111,55 @@
           "new_views": 60,
           "posts": 47,
           "subscribers": 88
+        },
+        {
+          "date": "2026-12-03",
+          "total_views": 1002,
+          "new_views": 58,
+          "posts": 48,
+          "subscribers": 88
         }
       ],
       "posts": [
         {
           "id": "mid.ffffbf5e8117157d019d365b105e00d2",
           "date": "2026-03-28",
-          "views": 34,
+          "views": 36,
           "text": "https://rutube.ru/video/266f4784cbc6956660f878a1aaa3b89a/?r=wd",
           "url": "https://max.ru/channel_noroutine/AZ02WxBeANI"
         },
         {
           "id": "mid.ffffbf5e8117157d019d3ab64060227d",
           "date": "2026-03-29",
-          "views": 49,
+          "views": 52,
           "text": "Привет! Как дела?",
           "url": "https://max.ru/channel_noroutine/AZ06tkBgIn0"
         },
         {
           "id": "mid.ffffbf5e8117157d019d3e4740753338",
           "date": "2026-03-30",
-          "views": 38,
+          "views": 41,
           "text": "Тест",
           "url": "https://max.ru/channel_noroutine/AZ0-R0B1Mzg"
         },
         {
           "id": "mid.ffffbf5e8117157d019d3e43f2090bc5",
           "date": "2026-03-30",
-          "views": 43,
+          "views": 46,
           "text": "Тест",
           "url": "https://max.ru/channel_noroutine/AZ0-Q_IJC8U"
         },
         {
           "id": "mid.ffffbf5e8117157d019d67ce164b5543",
           "date": "2026-04-07",
-          "views": 43,
+          "views": 46,
           "text": "https://rutube.ru/video/9717098d5b775538052c254cd4719b14/",
           "url": "https://max.ru/channel_noroutine/AZ1nzhZLVUM"
         },
         {
           "id": "mid.ffffbf5e8117157d019e6e7c384269cc",
           "date": "2026-05-28",
-          "views": 29,
+          "views": 30,
           "text": "Яндекс Трекер: автоматизация и интеграции. Быстрый старт | Часть 1 https://rutube.ru/video/b57b0c7f1c39bc5a3b1ae1416209c",
           "url": "https://max.ru/channel_noroutine/AZ5ufDhCacw"
         },
@@ -1264,7 +1278,7 @@
         {
           "id": "mid.ffffbf5e8117157d01a163ab01931306",
           "date": "2026-10-22",
-          "views": 10,
+          "views": 11,
           "text": "🚀 Как измерить эффективность автоматизации\n\nПроблема: Сколько времени уходит на рутинные задачи, а в итоге мы всё равно ",
           "url": "https://max.ru/channel_noroutine/AaFjqwGTEwY"
         },
@@ -1425,16 +1439,23 @@
         {
           "id": "mid.ffffbf5e8117157d01a228f1e7072866",
           "date": "2026-11-29",
-          "views": 43,
+          "views": 44,
           "text": "Продолжаю тему: 🤖 Как самозанятому запустить своего бота в MAX: простая пошаговая инструкция в карточках \n\nХотите автома",
           "url": "https://max.ru/channel_noroutine/AaIo8ecHKGY"
         },
         {
           "id": "mid.ffffbf5e8117157d01a230f087165d0c",
           "date": "2026-12-01",
-          "views": 40,
+          "views": 56,
           "text": "🔄 Рабочие процессы в Яндекс Трекере: гайд по настройке\n\nРабочие процессы — это основа вашей команды. Без четких правил и",
           "url": "https://max.ru/channel_noroutine/AaIw8IcWXQw"
+        },
+        {
+          "id": "mid.ffffbf5e8117157d01a237fb2d053653",
+          "date": "2026-12-02",
+          "views": 25,
+          "text": "🔧 Плагины для Яндекс Трекера: расширяем возможности\n\nПлагины для Яндекс Трекера — это то, что может значительно упростит",
+          "url": "https://max.ru/channel_noroutine/AaI3-y0FNlM"
         }
       ]
     }

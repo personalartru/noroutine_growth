@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-03T06:36:11+00:00",
+  "updated_at": "2026-12-04T07:37:14+00:00",
   "channels": {
     "telegram": {
       "subscribers": 17,
@@ -205,6 +205,13 @@
           "date": "2026-12-03",
           "total_views": 3162,
           "new_views": 3,
+          "posts": 127,
+          "subscribers": 17
+        },
+        {
+          "date": "2026-12-04",
+          "total_views": 3162,
+          "new_views": 0,
           "posts": 127,
           "subscribers": 17
         }
@@ -914,7 +921,7 @@
     },
     "max": {
       "subscribers": 88,
-      "total_views": 1002,
+      "total_views": 1019,
       "daily": [
         {
           "date": "2026-10-23",
@@ -1116,6 +1123,13 @@
           "date": "2026-12-03",
           "total_views": 1002,
           "new_views": 58,
+          "posts": 48,
+          "subscribers": 88
+        },
+        {
+          "date": "2026-12-04",
+          "total_views": 1019,
+          "new_views": 17,
           "posts": 48,
           "subscribers": 88
         }
@@ -1439,21 +1453,21 @@
         {
           "id": "mid.ffffbf5e8117157d01a228f1e7072866",
           "date": "2026-11-29",
-          "views": 44,
+          "views": 45,
           "text": "Продолжаю тему: 🤖 Как самозанятому запустить своего бота в MAX: простая пошаговая инструкция в карточках \n\nХотите автома",
           "url": "https://max.ru/channel_noroutine/AaIo8ecHKGY"
         },
         {
           "id": "mid.ffffbf5e8117157d01a230f087165d0c",
           "date": "2026-12-01",
-          "views": 56,
+          "views": 60,
           "text": "🔄 Рабочие процессы в Яндекс Трекере: гайд по настройке\n\nРабочие процессы — это основа вашей команды. Без четких правил и",
           "url": "https://max.ru/channel_noroutine/AaIw8IcWXQw"
         },
         {
           "id": "mid.ffffbf5e8117157d01a237fb2d053653",
           "date": "2026-12-02",
-          "views": 25,
+          "views": 37,
           "text": "🔧 Плагины для Яндекс Трекера: расширяем возможности\n\nПлагины для Яндекс Трекера — это то, что может значительно упростит",
           "url": "https://max.ru/channel_noroutine/AaI3-y0FNlM"
         }

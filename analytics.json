@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-04T07:37:14+00:00",
+  "updated_at": "2026-12-04T20:29:58+00:00",
   "channels": {
     "telegram": {
       "subscribers": 17,
@@ -920,8 +920,8 @@
       ]
     },
     "max": {
-      "subscribers": 88,
-      "total_views": 1019,
+      "subscribers": 89,
+      "total_views": 1049,
       "daily": [
         {
           "date": "2026-10-23",
@@ -1128,45 +1128,45 @@
         },
         {
           "date": "2026-12-04",
-          "total_views": 1019,
-          "new_views": 17,
+          "total_views": 1049,
+          "new_views": 30,
           "posts": 48,
-          "subscribers": 88
+          "subscribers": 89
         }
       ],
       "posts": [
         {
           "id": "mid.ffffbf5e8117157d019d365b105e00d2",
           "date": "2026-03-28",
-          "views": 36,
+          "views": 37,
           "text": "https://rutube.ru/video/266f4784cbc6956660f878a1aaa3b89a/?r=wd",
           "url": "https://max.ru/channel_noroutine/AZ02WxBeANI"
         },
         {
           "id": "mid.ffffbf5e8117157d019d3ab64060227d",
           "date": "2026-03-29",
-          "views": 52,
+          "views": 53,
           "text": "Привет! Как дела?",
           "url": "https://max.ru/channel_noroutine/AZ06tkBgIn0"
         },
         {
           "id": "mid.ffffbf5e8117157d019d3e4740753338",
           "date": "2026-03-30",
-          "views": 41,
+          "views": 42,
           "text": "Тест",
           "url": "https://max.ru/channel_noroutine/AZ0-R0B1Mzg"
         },
         {
           "id": "mid.ffffbf5e8117157d019d3e43f2090bc5",
           "date": "2026-03-30",
-          "views": 46,
+          "views": 47,
           "text": "Тест",
           "url": "https://max.ru/channel_noroutine/AZ0-Q_IJC8U"
         },
         {
           "id": "mid.ffffbf5e8117157d019d67ce164b5543",
           "date": "2026-04-07",
-          "views": 46,
+          "views": 47,
           "text": "https://rutube.ru/video/9717098d5b775538052c254cd4719b14/",
           "url": "https://max.ru/channel_noroutine/AZ1nzhZLVUM"
         },
@@ -1460,16 +1460,23 @@
         {
           "id": "mid.ffffbf5e8117157d01a230f087165d0c",
           "date": "2026-12-01",
-          "views": 60,
+          "views": 62,
           "text": "🔄 Рабочие процессы в Яндекс Трекере: гайд по настройке\n\nРабочие процессы — это основа вашей команды. Без четких правил и",
           "url": "https://max.ru/channel_noroutine/AaIw8IcWXQw"
         },
         {
           "id": "mid.ffffbf5e8117157d01a237fb2d053653",
           "date": "2026-12-02",
-          "views": 37,
+          "views": 40,
           "text": "🔧 Плагины для Яндекс Трекера: расширяем возможности\n\nПлагины для Яндекс Трекера — это то, что может значительно упростит",
           "url": "https://max.ru/channel_noroutine/AaI3-y0FNlM"
+        },
+        {
+          "id": "mid.ffffbf5e8117157d01a241945b3443f1",
+          "date": "2026-12-04",
+          "views": 20,
+          "text": "📬 Почта без хаоса: превращаем ящик в инструмент продуктивности\n\nДумаю, что многим знакомо это чувство, когда заходишь в ",
+          "url": "https://max.ru/channel_noroutine/AaJBlFs0Q_E"
         }
       ]
     }

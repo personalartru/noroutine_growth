@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-04T20:29:58+00:00",
+  "updated_at": "2026-12-05T06:44:13+00:00",
   "channels": {
     "telegram": {
       "subscribers": 17,
@@ -210,6 +210,13 @@
         },
         {
           "date": "2026-12-04",
+          "total_views": 3162,
+          "new_views": 0,
+          "posts": 127,
+          "subscribers": 17
+        },
+        {
+          "date": "2026-12-05",
           "total_views": 3162,
           "new_views": 0,
           "posts": 127,
@@ -920,8 +927,8 @@
       ]
     },
     "max": {
-      "subscribers": 89,
-      "total_views": 1049,
+      "subscribers": 90,
+      "total_views": 1058,
       "daily": [
         {
           "date": "2026-10-23",
@@ -1132,6 +1139,13 @@
           "new_views": 30,
           "posts": 48,
           "subscribers": 89
+        },
+        {
+          "date": "2026-12-05",
+          "total_views": 1058,
+          "new_views": 9,
+          "posts": 49,
+          "subscribers": 90
         }
       ],
       "posts": [
@@ -1152,7 +1166,7 @@
         {
           "id": "mid.ffffbf5e8117157d019d3e4740753338",
           "date": "2026-03-30",
-          "views": 42,
+          "views": 43,
           "text": "Тест",
           "url": "https://max.ru/channel_noroutine/AZ0-R0B1Mzg"
         },
@@ -1166,7 +1180,7 @@
         {
           "id": "mid.ffffbf5e8117157d019d67ce164b5543",
           "date": "2026-04-07",
-          "views": 47,
+          "views": 48,
           "text": "https://rutube.ru/video/9717098d5b775538052c254cd4719b14/",
           "url": "https://max.ru/channel_noroutine/AZ1nzhZLVUM"
         },
@@ -1215,7 +1229,7 @@
         {
           "id": "mid.ffffbf5e8117157d01a142ddbec31728",
           "date": "2026-10-16",
-          "views": 9,
+          "views": 10,
           "text": "🚀 5 трендов автоматизации в IT (октябрь 2026)\n\nПроблема: рутина съедает до 30% времени. Вместо фич мы сводим отчеты и от",
           "url": "https://max.ru/channel_noroutine/AaFC3b7DFyg"
         },
@@ -1467,14 +1481,14 @@
         {
           "id": "mid.ffffbf5e8117157d01a237fb2d053653",
           "date": "2026-12-02",
-          "views": 40,
+          "views": 41,
           "text": "🔧 Плагины для Яндекс Трекера: расширяем возможности\n\nПлагины для Яндекс Трекера — это то, что может значительно упростит",
           "url": "https://max.ru/channel_noroutine/AaI3-y0FNlM"
         },
         {
           "id": "mid.ffffbf5e8117157d01a241945b3443f1",
           "date": "2026-12-04",
-          "views": 20,
+          "views": 25,
           "text": "📬 Почта без хаоса: превращаем ящик в инструмент продуктивности\n\nДумаю, что многим знакомо это чувство, когда заходишь в ",
           "url": "https://max.ru/channel_noroutine/AaJBlFs0Q_E"
         }

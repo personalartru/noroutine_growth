@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-06T20:02:03+00:00",
+  "updated_at": "2026-12-07T07:00:30+00:00",
   "channels": {
     "telegram": {
       "subscribers": 17,
@@ -224,6 +224,13 @@
         },
         {
           "date": "2026-12-06",
+          "total_views": 3162,
+          "new_views": 0,
+          "posts": 127,
+          "subscribers": 17
+        },
+        {
+          "date": "2026-12-07",
           "total_views": 3162,
           "new_views": 0,
           "posts": 127,
@@ -934,8 +941,8 @@
       ]
     },
     "max": {
-      "subscribers": 95,
-      "total_views": 1199,
+      "subscribers": 96,
+      "total_views": 1210,
       "daily": [
         {
           "date": "2026-10-23",
@@ -1160,6 +1167,13 @@
           "new_views": 70,
           "posts": 49,
           "subscribers": 95
+        },
+        {
+          "date": "2026-12-07",
+          "total_views": 1210,
+          "new_views": 11,
+          "posts": 50,
+          "subscribers": 96
         }
       ],
       "posts": [
@@ -1481,7 +1495,7 @@
         {
           "id": "mid.ffffbf5e8117157d01a228f1e7072866",
           "date": "2026-11-29",
-          "views": 73,
+          "views": 75,
           "text": "Продолжаю тему: 🤖 Как самозанятому запустить своего бота в MAX: простая пошаговая инструкция в карточках \n\nХотите автома",
           "url": "https://max.ru/channel_noroutine/AaIo8ecHKGY"
         },
@@ -1502,14 +1516,14 @@
         {
           "id": "mid.ffffbf5e8117157d01a241945b3443f1",
           "date": "2026-12-04",
-          "views": 55,
+          "views": 58,
           "text": "📬 Почта без хаоса: превращаем ящик в инструмент продуктивности\n\nДумаю, что многим знакомо это чувство, когда заходишь в ",
           "url": "https://max.ru/channel_noroutine/AaJBlFs0Q_E"
         },
         {
           "id": "mid.ffffbf5e8117157d01a24a1d7b285485",
           "date": "2026-12-06",
-          "views": 32,
+          "views": 38,
           "text": "Привет! \n\n⚠️ Хотите узнать шокирующую правду о вашей рутине?\n\n⏳ Каждый день вы теряете часы своего времени выполняя рути",
           "url": "https://max.ru/channel_noroutine/AaJKHXsoVIU"
         }

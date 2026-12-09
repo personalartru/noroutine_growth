@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-09T03:26:43+00:00",
+  "updated_at": "2026-12-09T20:14:23+00:00",
   "channels": {
     "telegram": {
       "subscribers": 17,
@@ -955,8 +955,8 @@
       ]
     },
     "max": {
-      "subscribers": 102,
-      "total_views": 1356,
+      "subscribers": 103,
+      "total_views": 1411,
       "daily": [
         {
           "date": "2026-10-23",
@@ -1198,10 +1198,10 @@
         },
         {
           "date": "2026-12-09",
-          "total_views": 1356,
-          "new_views": 10,
+          "total_views": 1411,
+          "new_views": 55,
           "posts": 52,
-          "subscribers": 102
+          "subscribers": 103
         }
       ],
       "posts": [
@@ -1222,28 +1222,28 @@
         {
           "id": "mid.ffffbf5e8117157d019d3e4740753338",
           "date": "2026-03-30",
-          "views": 49,
+          "views": 51,
           "text": "Тест",
           "url": "https://max.ru/channel_noroutine/AZ0-R0B1Mzg"
         },
         {
           "id": "mid.ffffbf5e8117157d019d3e43f2090bc5",
           "date": "2026-03-30",
-          "views": 53,
+          "views": 55,
           "text": "Тест",
           "url": "https://max.ru/channel_noroutine/AZ0-Q_IJC8U"
         },
         {
           "id": "mid.ffffbf5e8117157d019d67ce164b5543",
           "date": "2026-04-07",
-          "views": 54,
+          "views": 56,
           "text": "https://rutube.ru/video/9717098d5b775538052c254cd4719b14/",
           "url": "https://max.ru/channel_noroutine/AZ1nzhZLVUM"
         },
         {
           "id": "mid.ffffbf5e8117157d019e6e7c384269cc",
           "date": "2026-05-28",
-          "views": 36,
+          "views": 38,
           "text": "Яндекс Трекер: автоматизация и интеграции. Быстрый старт | Часть 1 https://rutube.ru/video/b57b0c7f1c39bc5a3b1ae1416209c",
           "url": "https://max.ru/channel_noroutine/AZ5ufDhCacw"
         },
@@ -1397,14 +1397,14 @@
         {
           "id": "mid.ffffbf5e8117157d01a17c2d11f34267",
           "date": "2026-10-27",
-          "views": 9,
+          "views": 10,
           "text": "Сколько часов и денег у вас забирает рутина?\n\n⚡Вот бесплатный калькулятор автоматизации: без регистрации и почты, всё сч",
           "url": "https://max.ru/channel_noroutine/AaF8LRHzQmc"
         },
         {
           "id": "mid.ffffbf5e8117157d01a182ca59cf2b80",
           "date": "2026-10-28",
-          "views": 8,
+          "views": 9,
           "text": "🛠️ Доски задач в Яндекс Трекере: ваш новый помощник\n\nДоски задач в Яндекс Трекере — это отличный способ организовать раб",
           "url": "https://max.ru/channel_noroutine/AaGCylnPK4A"
         },
@@ -1537,7 +1537,7 @@
         {
           "id": "mid.ffffbf5e8117157d01a237fb2d053653",
           "date": "2026-12-02",
-          "views": 54,
+          "views": 55,
           "text": "🔧 Плагины для Яндекс Трекера: расширяем возможности\n\nПлагины для Яндекс Трекера — это то, что может значительно упростит",
           "url": "https://max.ru/channel_noroutine/AaI3-y0FNlM"
         },
@@ -1551,23 +1551,30 @@
         {
           "id": "mid.ffffbf5e8117157d01a24a1d7b285485",
           "date": "2026-12-06",
-          "views": 51,
+          "views": 53,
           "text": "Привет! \n\n⚠️ Хотите узнать шокирующую правду о вашей рутине?\n\n⏳ Каждый день вы теряете часы своего времени выполняя рути",
           "url": "https://max.ru/channel_noroutine/AaJKHXsoVIU"
         },
         {
           "id": "mid.ffffbf5e8117157d01a25029c2d21440",
           "date": "2026-12-07",
-          "views": 60,
+          "views": 66,
           "text": "Поделитесь в комментариях, какая рутина отнимает больше всего времени, а я вам подскажу, как от неё избавится.\n\n#автомат",
           "url": "https://max.ru/channel_noroutine/AaJQKcLSFEA"
         },
         {
           "id": "mid.ffffbf5e8117157d01a255e34daa0b7f",
           "date": "2026-12-08",
-          "views": 33,
+          "views": 46,
           "text": "🤖 Как Алиса AI поможет навести порядок на Яндекс Диске?\n\nУстали искать нужные документы в хаосе из папок и файлов? Алиса",
           "url": "https://max.ru/channel_noroutine/AaJV402qC38"
+        },
+        {
+          "id": "mid.ffffbf5e8117157d01a25afe84367088",
+          "date": "2026-12-09",
+          "views": 23,
+          "text": "🖌 Яндекс Доски: ваш инструмент для визуализации и командной работы\n\nСегодня расскажу про ещё один полезный инструмент, к",
+          "url": "https://max.ru/channel_noroutine/AaJa_oQ2cIg"
         }
       ]
     }

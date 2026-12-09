@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-08T17:52:34+00:00",
+  "updated_at": "2026-12-09T03:26:43+00:00",
   "channels": {
     "telegram": {
       "subscribers": 17,
@@ -240,6 +240,13 @@
           "date": "2026-12-08",
           "total_views": 3164,
           "new_views": 2,
+          "posts": 127,
+          "subscribers": 17
+        },
+        {
+          "date": "2026-12-09",
+          "total_views": 3164,
+          "new_views": 0,
           "posts": 127,
           "subscribers": 17
         }
@@ -948,8 +955,8 @@
       ]
     },
     "max": {
-      "subscribers": 101,
-      "total_views": 1346,
+      "subscribers": 102,
+      "total_views": 1356,
       "daily": [
         {
           "date": "2026-10-23",
@@ -1188,6 +1195,13 @@
           "new_views": 65,
           "posts": 51,
           "subscribers": 101
+        },
+        {
+          "date": "2026-12-09",
+          "total_views": 1356,
+          "new_views": 10,
+          "posts": 52,
+          "subscribers": 102
         }
       ],
       "posts": [
@@ -1544,14 +1558,14 @@
         {
           "id": "mid.ffffbf5e8117157d01a25029c2d21440",
           "date": "2026-12-07",
-          "views": 57,
+          "views": 60,
           "text": "Поделитесь в комментариях, какая рутина отнимает больше всего времени, а я вам подскажу, как от неё избавится.\n\n#автомат",
           "url": "https://max.ru/channel_noroutine/AaJQKcLSFEA"
         },
         {
           "id": "mid.ffffbf5e8117157d01a255e34daa0b7f",
           "date": "2026-12-08",
-          "views": 26,
+          "views": 33,
           "text": "🤖 Как Алиса AI поможет навести порядок на Яндекс Диске?\n\nУстали искать нужные документы в хаосе из папок и файлов? Алиса",
           "url": "https://max.ru/channel_noroutine/AaJV402qC38"
         }

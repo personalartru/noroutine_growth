@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-09T20:14:23+00:00",
+  "updated_at": "2026-12-10T13:41:28+00:00",
   "channels": {
     "telegram": {
       "subscribers": 17,
@@ -245,6 +245,13 @@
         },
         {
           "date": "2026-12-09",
+          "total_views": 3164,
+          "new_views": 0,
+          "posts": 127,
+          "subscribers": 17
+        },
+        {
+          "date": "2026-12-10",
           "total_views": 3164,
           "new_views": 0,
           "posts": 127,
@@ -956,7 +963,7 @@
     },
     "max": {
       "subscribers": 103,
-      "total_views": 1411,
+      "total_views": 1447,
       "daily": [
         {
           "date": "2026-10-23",
@@ -1202,6 +1209,13 @@
           "new_views": 55,
           "posts": 52,
           "subscribers": 103
+        },
+        {
+          "date": "2026-12-10",
+          "total_views": 1447,
+          "new_views": 36,
+          "posts": 54,
+          "subscribers": 103
         }
       ],
       "posts": [
@@ -1243,14 +1257,14 @@
         {
           "id": "mid.ffffbf5e8117157d019e6e7c384269cc",
           "date": "2026-05-28",
-          "views": 38,
+          "views": 39,
           "text": "Яндекс Трекер: автоматизация и интеграции. Быстрый старт | Часть 1 https://rutube.ru/video/b57b0c7f1c39bc5a3b1ae1416209c",
           "url": "https://max.ru/channel_noroutine/AZ5ufDhCacw"
         },
         {
           "id": "mid.ffffbf5e8117157d019ea36fb3457bc3",
           "date": "2026-06-07",
-          "views": 29,
+          "views": 30,
           "text": "https://vkvideo.ru/video-236947565_456239020",
           "url": "https://max.ru/channel_noroutine/AZ6jb7NFe8M"
         },
@@ -1565,16 +1579,23 @@
         {
           "id": "mid.ffffbf5e8117157d01a255e34daa0b7f",
           "date": "2026-12-08",
-          "views": 46,
+          "views": 49,
           "text": "🤖 Как Алиса AI поможет навести порядок на Яндекс Диске?\n\nУстали искать нужные документы в хаосе из папок и файлов? Алиса",
           "url": "https://max.ru/channel_noroutine/AaJV402qC38"
         },
         {
           "id": "mid.ffffbf5e8117157d01a25afe84367088",
           "date": "2026-12-09",
-          "views": 23,
+          "views": 38,
           "text": "🖌 Яндекс Доски: ваш инструмент для визуализации и командной работы\n\nСегодня расскажу про ещё один полезный инструмент, к",
           "url": "https://max.ru/channel_noroutine/AaJa_oQ2cIg"
+        },
+        {
+          "id": "mid.ffffbf5e8117157d01a25f6e5ea13957",
+          "date": "2026-12-10",
+          "views": 16,
+          "text": "📺 Обзор сервисов для видеозвонков и вебинаров\n\nВидеозвонки стали неотъемлемой частью нашей жизни и делают коммуникации б",
+          "url": "https://max.ru/channel_noroutine/AaJfbl6hOVc"
         }
       ]
     }

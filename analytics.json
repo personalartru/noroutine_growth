@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-10T13:41:28+00:00",
+  "updated_at": "2026-12-11T08:59:37+00:00",
   "channels": {
     "telegram": {
       "subscribers": 17,
-      "total_views": 3164,
+      "total_views": 3165,
       "daily": [
         {
           "date": "2026-10-23",
@@ -254,6 +254,13 @@
           "date": "2026-12-10",
           "total_views": 3164,
           "new_views": 0,
+          "posts": 127,
+          "subscribers": 17
+        },
+        {
+          "date": "2026-12-11",
+          "total_views": 3165,
+          "new_views": 1,
           "posts": 127,
           "subscribers": 17
         }
@@ -955,15 +962,15 @@
         {
           "id": "209",
           "date": "2026-12-02",
-          "views": 4,
+          "views": 5,
           "text": "🔧   Плагины для Яндекс Трекера: расширяем возможности   Плагины для Яндекс Трекера — это то, что может значительно упрос",
           "url": "https://t.me/noroutine2026/209"
         }
       ]
     },
     "max": {
-      "subscribers": 103,
-      "total_views": 1447,
+      "subscribers": 104,
+      "total_views": 1479,
       "daily": [
         {
           "date": "2026-10-23",
@@ -1216,6 +1223,13 @@
           "new_views": 36,
           "posts": 54,
           "subscribers": 103
+        },
+        {
+          "date": "2026-12-11",
+          "total_views": 1479,
+          "new_views": 32,
+          "posts": 54,
+          "subscribers": 104
         }
       ],
       "posts": [
@@ -1250,21 +1264,21 @@
         {
           "id": "mid.ffffbf5e8117157d019d67ce164b5543",
           "date": "2026-04-07",
-          "views": 56,
+          "views": 57,
           "text": "https://rutube.ru/video/9717098d5b775538052c254cd4719b14/",
           "url": "https://max.ru/channel_noroutine/AZ1nzhZLVUM"
         },
         {
           "id": "mid.ffffbf5e8117157d019e6e7c384269cc",
           "date": "2026-05-28",
-          "views": 39,
+          "views": 40,
           "text": "Яндекс Трекер: автоматизация и интеграции. Быстрый старт | Часть 1 https://rutube.ru/video/b57b0c7f1c39bc5a3b1ae1416209c",
           "url": "https://max.ru/channel_noroutine/AZ5ufDhCacw"
         },
         {
           "id": "mid.ffffbf5e8117157d019ea36fb3457bc3",
           "date": "2026-06-07",
-          "views": 30,
+          "views": 31,
           "text": "https://vkvideo.ru/video-236947565_456239020",
           "url": "https://max.ru/channel_noroutine/AZ6jb7NFe8M"
         },
@@ -1292,14 +1306,14 @@
         {
           "id": "mid.ffffbf5e8117157d01a143eec2f6295e",
           "date": "2026-10-16",
-          "views": 6,
+          "views": 7,
           "text": "🚀 Яндекс Трекер: локальное поле в задаче — зачем и как его обновить?\n\nЗачем это нужно? В быстро меняющемся мире автомати",
           "url": "https://max.ru/channel_noroutine/AaFD7sL2KV4"
         },
         {
           "id": "mid.ffffbf5e8117157d01a142ddbec31728",
           "date": "2026-10-16",
-          "views": 10,
+          "views": 11,
           "text": "🚀 5 трендов автоматизации в IT (октябрь 2026)\n\nПроблема: рутина съедает до 30% времени. Вместо фич мы сводим отчеты и от",
           "url": "https://max.ru/channel_noroutine/AaFC3b7DFyg"
         },
@@ -1579,21 +1593,21 @@
         {
           "id": "mid.ffffbf5e8117157d01a255e34daa0b7f",
           "date": "2026-12-08",
-          "views": 49,
+          "views": 51,
           "text": "🤖 Как Алиса AI поможет навести порядок на Яндекс Диске?\n\nУстали искать нужные документы в хаосе из папок и файлов? Алиса",
           "url": "https://max.ru/channel_noroutine/AaJV402qC38"
         },
         {
           "id": "mid.ffffbf5e8117157d01a25afe84367088",
           "date": "2026-12-09",
-          "views": 38,
+          "views": 41,
           "text": "🖌 Яндекс Доски: ваш инструмент для визуализации и командной работы\n\nСегодня расскажу про ещё один полезный инструмент, к",
           "url": "https://max.ru/channel_noroutine/AaJa_oQ2cIg"
         },
         {
           "id": "mid.ffffbf5e8117157d01a25f6e5ea13957",
           "date": "2026-12-10",
-          "views": 16,
+          "views": 38,
           "text": "📺 Обзор сервисов для видеозвонков и вебинаров\n\nВидеозвонки стали неотъемлемой частью нашей жизни и делают коммуникации б",
           "url": "https://max.ru/channel_noroutine/AaJfbl6hOVc"
         }

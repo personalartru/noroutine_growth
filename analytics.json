@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-11T08:59:37+00:00",
+  "updated_at": "2026-12-12T05:27:07+00:00",
   "channels": {
     "telegram": {
       "subscribers": 17,
@@ -261,6 +261,13 @@
           "date": "2026-12-11",
           "total_views": 3165,
           "new_views": 1,
+          "posts": 127,
+          "subscribers": 17
+        },
+        {
+          "date": "2026-12-12",
+          "total_views": 3165,
+          "new_views": 0,
           "posts": 127,
           "subscribers": 17
         }
@@ -969,8 +976,8 @@
       ]
     },
     "max": {
-      "subscribers": 104,
-      "total_views": 1479,
+      "subscribers": 103,
+      "total_views": 1495,
       "daily": [
         {
           "date": "2026-10-23",
@@ -1230,6 +1237,13 @@
           "new_views": 32,
           "posts": 54,
           "subscribers": 104
+        },
+        {
+          "date": "2026-12-12",
+          "total_views": 1495,
+          "new_views": 16,
+          "posts": 54,
+          "subscribers": 103
         }
       ],
       "posts": [
@@ -1285,14 +1299,14 @@
         {
           "id": "mid.ffffbf5e8117157d01a0fe6ccd7b2b2b",
           "date": "2026-10-02",
-          "views": 17,
+          "views": 18,
           "text": "https://rutube.ru/video/1dce1a567e36ed3f981d1da3d21e9387/",
           "url": "https://max.ru/channel_noroutine/AaD-bM17Kys"
         },
         {
           "id": "mid.ffffbf5e8117157d01a10d71ed6562af",
           "date": "2026-10-05",
-          "views": 15,
+          "views": 16,
           "text": "https://rutube.ru/video/8a274965cba876ebbcb14c74b0aec75e/",
           "url": "https://max.ru/channel_noroutine/AaENce1lYq8"
         },
@@ -1600,14 +1614,14 @@
         {
           "id": "mid.ffffbf5e8117157d01a25afe84367088",
           "date": "2026-12-09",
-          "views": 41,
+          "views": 47,
           "text": "🖌 Яндекс Доски: ваш инструмент для визуализации и командной работы\n\nСегодня расскажу про ещё один полезный инструмент, к",
           "url": "https://max.ru/channel_noroutine/AaJa_oQ2cIg"
         },
         {
           "id": "mid.ffffbf5e8117157d01a25f6e5ea13957",
           "date": "2026-12-10",
-          "views": 38,
+          "views": 46,
           "text": "📺 Обзор сервисов для видеозвонков и вебинаров\n\nВидеозвонки стали неотъемлемой частью нашей жизни и делают коммуникации б",
           "url": "https://max.ru/channel_noroutine/AaJfbl6hOVc"
         }

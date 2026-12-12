@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-12T05:27:07+00:00",
+  "updated_at": "2026-12-12T21:47:38+00:00",
   "channels": {
     "telegram": {
       "subscribers": 17,
@@ -977,7 +977,7 @@
     },
     "max": {
       "subscribers": 103,
-      "total_views": 1495,
+      "total_views": 1543,
       "daily": [
         {
           "date": "2026-10-23",
@@ -1240,8 +1240,8 @@
         },
         {
           "date": "2026-12-12",
-          "total_views": 1495,
-          "new_views": 16,
+          "total_views": 1543,
+          "new_views": 48,
           "posts": 54,
           "subscribers": 103
         }
@@ -1285,14 +1285,14 @@
         {
           "id": "mid.ffffbf5e8117157d019e6e7c384269cc",
           "date": "2026-05-28",
-          "views": 40,
+          "views": 41,
           "text": "Яндекс Трекер: автоматизация и интеграции. Быстрый старт | Часть 1 https://rutube.ru/video/b57b0c7f1c39bc5a3b1ae1416209c",
           "url": "https://max.ru/channel_noroutine/AZ5ufDhCacw"
         },
         {
           "id": "mid.ffffbf5e8117157d019ea36fb3457bc3",
           "date": "2026-06-07",
-          "views": 31,
+          "views": 32,
           "text": "https://vkvideo.ru/video-236947565_456239020",
           "url": "https://max.ru/channel_noroutine/AZ6jb7NFe8M"
         },
@@ -1439,14 +1439,14 @@
         {
           "id": "mid.ffffbf5e8117157d01a17c2d11f34267",
           "date": "2026-10-27",
-          "views": 10,
+          "views": 12,
           "text": "Сколько часов и денег у вас забирает рутина?\n\n⚡Вот бесплатный калькулятор автоматизации: без регистрации и почты, всё сч",
           "url": "https://max.ru/channel_noroutine/AaF8LRHzQmc"
         },
         {
           "id": "mid.ffffbf5e8117157d01a182ca59cf2b80",
           "date": "2026-10-28",
-          "views": 9,
+          "views": 10,
           "text": "🛠️ Доски задач в Яндекс Трекере: ваш новый помощник\n\nДоски задач в Яндекс Трекере — это отличный способ организовать раб",
           "url": "https://max.ru/channel_noroutine/AaGCylnPK4A"
         },
@@ -1600,28 +1600,28 @@
         {
           "id": "mid.ffffbf5e8117157d01a25029c2d21440",
           "date": "2026-12-07",
-          "views": 66,
+          "views": 70,
           "text": "Поделитесь в комментариях, какая рутина отнимает больше всего времени, а я вам подскажу, как от неё избавится.\n\n#автомат",
           "url": "https://max.ru/channel_noroutine/AaJQKcLSFEA"
         },
         {
           "id": "mid.ffffbf5e8117157d01a255e34daa0b7f",
           "date": "2026-12-08",
-          "views": 51,
+          "views": 70,
           "text": "🤖 Как Алиса AI поможет навести порядок на Яндекс Диске?\n\nУстали искать нужные документы в хаосе из папок и файлов? Алиса",
           "url": "https://max.ru/channel_noroutine/AaJV402qC38"
         },
         {
           "id": "mid.ffffbf5e8117157d01a25afe84367088",
           "date": "2026-12-09",
-          "views": 47,
+          "views": 58,
           "text": "🖌 Яндекс Доски: ваш инструмент для визуализации и командной работы\n\nСегодня расскажу про ещё один полезный инструмент, к",
           "url": "https://max.ru/channel_noroutine/AaJa_oQ2cIg"
         },
         {
           "id": "mid.ffffbf5e8117157d01a25f6e5ea13957",
           "date": "2026-12-10",
-          "views": 46,
+          "views": 55,
           "text": "📺 Обзор сервисов для видеозвонков и вебинаров\n\nВидеозвонки стали неотъемлемой частью нашей жизни и делают коммуникации б",
           "url": "https://max.ru/channel_noroutine/AaJfbl6hOVc"
         }

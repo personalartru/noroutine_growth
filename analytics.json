@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-15T09:44:35+00:00",
+  "updated_at": "2026-12-16T05:42:33+00:00",
   "channels": {
     "telegram": {
       "subscribers": 17,
@@ -289,6 +289,13 @@
           "date": "2026-12-15",
           "total_views": 3168,
           "new_views": 2,
+          "posts": 127,
+          "subscribers": 17
+        },
+        {
+          "date": "2026-12-16",
+          "total_views": 3168,
+          "new_views": 0,
           "posts": 127,
           "subscribers": 17
         }
@@ -998,7 +1005,7 @@
     },
     "max": {
       "subscribers": 105,
-      "total_views": 1649,
+      "total_views": 1668,
       "daily": [
         {
           "date": "2026-10-23",
@@ -1284,6 +1291,13 @@
           "date": "2026-12-15",
           "total_views": 1649,
           "new_views": 62,
+          "posts": 55,
+          "subscribers": 105
+        },
+        {
+          "date": "2026-12-16",
+          "total_views": 1668,
+          "new_views": 19,
           "posts": 55,
           "subscribers": 105
         }
@@ -1635,42 +1649,42 @@
         {
           "id": "mid.ffffbf5e8117157d01a24a1d7b285485",
           "date": "2026-12-06",
-          "views": 53,
+          "views": 54,
           "text": "Привет! \n\n⚠️ Хотите узнать шокирующую правду о вашей рутине?\n\n⏳ Каждый день вы теряете часы своего времени выполняя рути",
           "url": "https://max.ru/channel_noroutine/AaJKHXsoVIU"
         },
         {
           "id": "mid.ffffbf5e8117157d01a25029c2d21440",
           "date": "2026-12-07",
-          "views": 71,
+          "views": 72,
           "text": "Поделитесь в комментариях, какая рутина отнимает больше всего времени, а я вам подскажу, как от неё избавится.\n\n#автомат",
           "url": "https://max.ru/channel_noroutine/AaJQKcLSFEA"
         },
         {
           "id": "mid.ffffbf5e8117157d01a255e34daa0b7f",
           "date": "2026-12-08",
-          "views": 89,
+          "views": 90,
           "text": "🤖 Как Алиса AI поможет навести порядок на Яндекс Диске?\n\nУстали искать нужные документы в хаосе из папок и файлов? Алиса",
           "url": "https://max.ru/channel_noroutine/AaJV402qC38"
         },
         {
           "id": "mid.ffffbf5e8117157d01a25afe84367088",
           "date": "2026-12-09",
-          "views": 70,
+          "views": 71,
           "text": "🖌 Яндекс Доски: ваш инструмент для визуализации и командной работы\n\nСегодня расскажу про ещё один полезный инструмент, к",
           "url": "https://max.ru/channel_noroutine/AaJa_oQ2cIg"
         },
         {
           "id": "mid.ffffbf5e8117157d01a25f6e5ea13957",
           "date": "2026-12-10",
-          "views": 73,
+          "views": 77,
           "text": "📺 Обзор сервисов для видеозвонков и вебинаров\n\nВидеозвонки стали неотъемлемой частью нашей жизни и делают коммуникации б",
           "url": "https://max.ru/channel_noroutine/AaJfbl6hOVc"
         },
         {
           "id": "mid.ffffbf5e8117157d01a273e146733ea4",
           "date": "2026-12-14",
-          "views": 38,
+          "views": 49,
           "text": "💡 Как загрузить свои стикеры в Макс?\n\n🛠 В этом видео я показываю, как быстро сделать свой набор стикеров для мессенджера",
           "url": "https://max.ru/channel_noroutine/AaJz4UZzPqQ"
         }

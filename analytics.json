@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17T12:38:11+00:00",
+  "updated_at": "2026-12-17T21:53:24+00:00",
   "channels": {
     "telegram": {
       "subscribers": 17,
@@ -1011,8 +1011,8 @@
       ]
     },
     "max": {
-      "subscribers": 111,
-      "total_views": 1740,
+      "subscribers": 114,
+      "total_views": 1743,
       "daily": [
         {
           "date": "2026-10-23",
@@ -1310,10 +1310,10 @@
         },
         {
           "date": "2026-12-17",
-          "total_views": 1740,
-          "new_views": 15,
+          "total_views": 1743,
+          "new_views": 3,
           "posts": 56,
-          "subscribers": 111
+          "subscribers": 114
         }
       ],
       "posts": [
@@ -1376,7 +1376,7 @@
         {
           "id": "mid.ffffbf5e8117157d01a10d71ed6562af",
           "date": "2026-10-05",
-          "views": 19,
+          "views": 21,
           "text": "https://rutube.ru/video/8a274965cba876ebbcb14c74b0aec75e/",
           "url": "https://max.ru/channel_noroutine/AaENce1lYq8"
         },
@@ -1705,7 +1705,7 @@
         {
           "id": "mid.ffffbf5e8117157d01a27de0e3b9037b",
           "date": "2026-12-16",
-          "views": 47,
+          "views": 48,
           "text": "🤖 Manus — ИИ-агент, который не только отвечает, но и делает.\n\nСегодня я расскажу про полезный инструмент на каждый день.",
           "url": "https://max.ru/channel_noroutine/AaJ94OO5A3s"
         }

@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16T23:51:22+00:00",
+  "updated_at": "2026-12-17T05:06:23+00:00",
   "channels": {
     "telegram": {
       "subscribers": 17,
@@ -294,6 +294,13 @@
         },
         {
           "date": "2026-12-16",
+          "total_views": 3168,
+          "new_views": 0,
+          "posts": 127,
+          "subscribers": 17
+        },
+        {
+          "date": "2026-12-17",
           "total_views": 3168,
           "new_views": 0,
           "posts": 127,
@@ -1005,7 +1012,7 @@
     },
     "max": {
       "subscribers": 110,
-      "total_views": 1721,
+      "total_views": 1725,
       "daily": [
         {
           "date": "2026-10-23",
@@ -1299,6 +1306,13 @@
           "total_views": 1721,
           "new_views": 14,
           "posts": 55,
+          "subscribers": 110
+        },
+        {
+          "date": "2026-12-17",
+          "total_views": 1725,
+          "new_views": 4,
+          "posts": 56,
           "subscribers": 110
         }
       ],
@@ -1684,14 +1698,14 @@
         {
           "id": "mid.ffffbf5e8117157d01a273e146733ea4",
           "date": "2026-12-14",
-          "views": 54,
+          "views": 55,
           "text": "💡 Как загрузить свои стикеры в Макс?\n\n🛠 В этом видео я показываю, как быстро сделать свой набор стикеров для мессенджера",
           "url": "https://max.ru/channel_noroutine/AaJz4UZzPqQ"
         },
         {
           "id": "mid.ffffbf5e8117157d01a27de0e3b9037b",
           "date": "2026-12-16",
-          "views": 31,
+          "views": 34,
           "text": "🤖 Manus — ИИ-агент, который не только отвечает, но и делает.\n\nСегодня я расскажу про полезный инструмент на каждый день.",
           "url": "https://max.ru/channel_noroutine/AaJ94OO5A3s"
         }

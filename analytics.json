@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-18T04:33:23+00:00",
+  "updated_at": "2026-12-18T12:13:24+00:00",
   "channels": {
     "telegram": {
       "subscribers": 17,
-      "total_views": 3168,
+      "total_views": 3170,
       "daily": [
         {
           "date": "2026-10-23",
@@ -308,8 +308,8 @@
         },
         {
           "date": "2026-12-18",
-          "total_views": 3168,
-          "new_views": 0,
+          "total_views": 3170,
+          "new_views": 2,
           "posts": 127,
           "subscribers": 17
         }
@@ -1004,22 +1004,22 @@
         {
           "id": "207",
           "date": "2026-12-01",
-          "views": 5,
+          "views": 6,
           "text": "🔄   Рабочие процессы в Яндекс Трекере: гайд по настройке   Рабочие процессы — это основа вашей команды. Без четких прави",
           "url": "https://t.me/noroutine2026/207"
         },
         {
           "id": "209",
           "date": "2026-12-02",
-          "views": 6,
+          "views": 7,
           "text": "🔧   Плагины для Яндекс Трекера: расширяем возможности   Плагины для Яндекс Трекера — это то, что может значительно упрос",
           "url": "https://t.me/noroutine2026/209"
         }
       ]
     },
     "max": {
-      "subscribers": 116,
-      "total_views": 1745,
+      "subscribers": 120,
+      "total_views": 1763,
       "daily": [
         {
           "date": "2026-10-23",
@@ -1324,10 +1324,10 @@
         },
         {
           "date": "2026-12-18",
-          "total_views": 1745,
-          "new_views": 2,
+          "total_views": 1763,
+          "new_views": 18,
           "posts": 56,
-          "subscribers": 116
+          "subscribers": 120
         }
       ],
       "posts": [
@@ -1383,7 +1383,7 @@
         {
           "id": "mid.ffffbf5e8117157d01a0fe6ccd7b2b2b",
           "date": "2026-10-02",
-          "views": 22,
+          "views": 23,
           "text": "https://rutube.ru/video/1dce1a567e36ed3f981d1da3d21e9387/",
           "url": "https://max.ru/channel_noroutine/AaD-bM17Kys"
         },
@@ -1411,7 +1411,7 @@
         {
           "id": "mid.ffffbf5e8117157d01a142ddbec31728",
           "date": "2026-10-16",
-          "views": 13,
+          "views": 14,
           "text": "🚀 5 трендов автоматизации в IT (октябрь 2026)\n\nПроблема: рутина съедает до 30% времени. Вместо фич мы сводим отчеты и от",
           "url": "https://max.ru/channel_noroutine/AaFC3b7DFyg"
         },
@@ -1712,16 +1712,23 @@
         {
           "id": "mid.ffffbf5e8117157d01a273e146733ea4",
           "date": "2026-12-14",
-          "views": 58,
+          "views": 59,
           "text": "💡 Как загрузить свои стикеры в Макс?\n\n🛠 В этом видео я показываю, как быстро сделать свой набор стикеров для мессенджера",
           "url": "https://max.ru/channel_noroutine/AaJz4UZzPqQ"
         },
         {
           "id": "mid.ffffbf5e8117157d01a27de0e3b9037b",
           "date": "2026-12-16",
-          "views": 49,
+          "views": 53,
           "text": "🤖 Manus — ИИ-агент, который не только отвечает, но и делает.\n\nСегодня я расскажу про полезный инструмент на каждый день.",
           "url": "https://max.ru/channel_noroutine/AaJ94OO5A3s"
+        },
+        {
+          "id": "mid.ffffbf5e8117157d01a2889847dd312a",
+          "date": "2026-12-18",
+          "views": 11,
+          "text": "🌐 Когда интернет — часть рабочего процесса, роутер тоже часть рабочего места. Нестабильная связь мешает созвонам, облачн",
+          "url": "https://max.ru/channel_noroutine/AaKImEfdMSo"
         }
       ]
     }

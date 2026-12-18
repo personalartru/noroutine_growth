@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18T12:13:24+00:00",
+  "updated_at": "2026-12-18T21:42:21+00:00",
   "channels": {
     "telegram": {
       "subscribers": 17,
@@ -309,7 +309,7 @@
         {
           "date": "2026-12-18",
           "total_views": 3170,
-          "new_views": 2,
+          "new_views": 0,
           "posts": 127,
           "subscribers": 17
         }
@@ -1019,7 +1019,7 @@
     },
     "max": {
       "subscribers": 120,
-      "total_views": 1763,
+      "total_views": 1781,
       "daily": [
         {
           "date": "2026-10-23",
@@ -1324,7 +1324,7 @@
         },
         {
           "date": "2026-12-18",
-          "total_views": 1763,
+          "total_views": 1781,
           "new_views": 18,
           "posts": 56,
           "subscribers": 120
@@ -1719,14 +1719,14 @@
         {
           "id": "mid.ffffbf5e8117157d01a27de0e3b9037b",
           "date": "2026-12-16",
-          "views": 53,
+          "views": 56,
           "text": "🤖 Manus — ИИ-агент, который не только отвечает, но и делает.\n\nСегодня я расскажу про полезный инструмент на каждый день.",
           "url": "https://max.ru/channel_noroutine/AaJ94OO5A3s"
         },
         {
           "id": "mid.ffffbf5e8117157d01a2889847dd312a",
           "date": "2026-12-18",
-          "views": 11,
+          "views": 26,
           "text": "🌐 Когда интернет — часть рабочего процесса, роутер тоже часть рабочего места. Нестабильная связь мешает созвонам, облачн",
           "url": "https://max.ru/channel_noroutine/AaKImEfdMSo"
         }

@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19T04:27:36+00:00",
+  "updated_at": "2026-12-19T11:40:11+00:00",
   "channels": {
     "telegram": {
       "subscribers": 17,
@@ -1026,7 +1026,7 @@
     },
     "max": {
       "subscribers": 121,
-      "total_views": 1783,
+      "total_views": 1826,
       "daily": [
         {
           "date": "2026-10-23",
@@ -1338,8 +1338,8 @@
         },
         {
           "date": "2026-12-19",
-          "total_views": 1783,
-          "new_views": 2,
+          "total_views": 1826,
+          "new_views": 43,
           "posts": 57,
           "subscribers": 121
         }
@@ -1348,63 +1348,63 @@
         {
           "id": "mid.ffffbf5e8117157d019d365b105e00d2",
           "date": "2026-03-28",
-          "views": 41,
+          "views": 42,
           "text": "https://rutube.ru/video/266f4784cbc6956660f878a1aaa3b89a/?r=wd",
           "url": "https://max.ru/channel_noroutine/AZ02WxBeANI"
         },
         {
           "id": "mid.ffffbf5e8117157d019d3ab64060227d",
           "date": "2026-03-29",
-          "views": 59,
+          "views": 60,
           "text": "Привет! Как дела?",
           "url": "https://max.ru/channel_noroutine/AZ06tkBgIn0"
         },
         {
           "id": "mid.ffffbf5e8117157d019d3e4740753338",
           "date": "2026-03-30",
-          "views": 51,
+          "views": 52,
           "text": "Тест",
           "url": "https://max.ru/channel_noroutine/AZ0-R0B1Mzg"
         },
         {
           "id": "mid.ffffbf5e8117157d019d3e43f2090bc5",
           "date": "2026-03-30",
-          "views": 55,
+          "views": 56,
           "text": "Тест",
           "url": "https://max.ru/channel_noroutine/AZ0-Q_IJC8U"
         },
         {
           "id": "mid.ffffbf5e8117157d019d67ce164b5543",
           "date": "2026-04-07",
-          "views": 59,
+          "views": 60,
           "text": "https://rutube.ru/video/9717098d5b775538052c254cd4719b14/",
           "url": "https://max.ru/channel_noroutine/AZ1nzhZLVUM"
         },
         {
           "id": "mid.ffffbf5e8117157d019e6e7c384269cc",
           "date": "2026-05-28",
-          "views": 46,
+          "views": 47,
           "text": "Яндекс Трекер: автоматизация и интеграции. Быстрый старт | Часть 1 https://rutube.ru/video/b57b0c7f1c39bc5a3b1ae1416209c",
           "url": "https://max.ru/channel_noroutine/AZ5ufDhCacw"
         },
         {
           "id": "mid.ffffbf5e8117157d019ea36fb3457bc3",
           "date": "2026-06-07",
-          "views": 38,
+          "views": 39,
           "text": "https://vkvideo.ru/video-236947565_456239020",
           "url": "https://max.ru/channel_noroutine/AZ6jb7NFe8M"
         },
         {
           "id": "mid.ffffbf5e8117157d01a0fe6ccd7b2b2b",
           "date": "2026-10-02",
-          "views": 23,
+          "views": 25,
           "text": "https://rutube.ru/video/1dce1a567e36ed3f981d1da3d21e9387/",
           "url": "https://max.ru/channel_noroutine/AaD-bM17Kys"
         },
         {
           "id": "mid.ffffbf5e8117157d01a10d71ed6562af",
           "date": "2026-10-05",
-          "views": 21,
+          "views": 23,
           "text": "https://rutube.ru/video/8a274965cba876ebbcb14c74b0aec75e/",
           "url": "https://max.ru/channel_noroutine/AaENce1lYq8"
         },
@@ -1425,7 +1425,7 @@
         {
           "id": "mid.ffffbf5e8117157d01a142ddbec31728",
           "date": "2026-10-16",
-          "views": 14,
+          "views": 16,
           "text": "🚀 5 трендов автоматизации в IT (октябрь 2026)\n\nПроблема: рутина съедает до 30% времени. Вместо фич мы сводим отчеты и от",
           "url": "https://max.ru/channel_noroutine/AaFC3b7DFyg"
         },
@@ -1572,14 +1572,14 @@
         {
           "id": "mid.ffffbf5e8117157d01a1ac4818e40653",
           "date": "2026-11-05",
-          "views": 5,
+          "views": 6,
           "text": "⏰ Больше не забудешь про дедлайн: синхронизируем Трекер с Календарём\n\nДедлайны в Яндекс Трекере — это как записки на хол",
           "url": "https://max.ru/channel_noroutine/AaGsSBjkBlM"
         },
         {
           "id": "mid.ffffbf5e8117157d01a1b1589eb924b1",
           "date": "2026-11-06",
-          "views": 9,
+          "views": 10,
           "text": "🍅 Метод Помидора: как вернуть время себе\n\nРутина часто поглощает наше время, оставляя лишь крошки для креативности и сер",
           "url": "https://max.ru/channel_noroutine/AaGxWJ65JLE"
         },
@@ -1719,28 +1719,28 @@
         {
           "id": "mid.ffffbf5e8117157d01a25f6e5ea13957",
           "date": "2026-12-10",
-          "views": 78,
+          "views": 79,
           "text": "📺 Обзор сервисов для видеозвонков и вебинаров\n\nВидеозвонки стали неотъемлемой частью нашей жизни и делают коммуникации б",
           "url": "https://max.ru/channel_noroutine/AaJfbl6hOVc"
         },
         {
           "id": "mid.ffffbf5e8117157d01a273e146733ea4",
           "date": "2026-12-14",
-          "views": 59,
+          "views": 60,
           "text": "💡 Как загрузить свои стикеры в Макс?\n\n🛠 В этом видео я показываю, как быстро сделать свой набор стикеров для мессенджера",
           "url": "https://max.ru/channel_noroutine/AaJz4UZzPqQ"
         },
         {
           "id": "mid.ffffbf5e8117157d01a27de0e3b9037b",
           "date": "2026-12-16",
-          "views": 57,
+          "views": 63,
           "text": "🤖 Manus — ИИ-агент, который не только отвечает, но и делает.\n\nСегодня я расскажу про полезный инструмент на каждый день.",
           "url": "https://max.ru/channel_noroutine/AaJ94OO5A3s"
         },
         {
           "id": "mid.ffffbf5e8117157d01a2889847dd312a",
           "date": "2026-12-18",
-          "views": 27,
+          "views": 47,
           "text": "🌐 Когда интернет — часть рабочего процесса, роутер тоже часть рабочего места. Нестабильная связь мешает созвонам, облачн",
           "url": "https://max.ru/channel_noroutine/AaKImEfdMSo"
         }

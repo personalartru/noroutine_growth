@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-20T11:48:34+00:00",
+  "updated_at": "2026-12-20T17:00:27+00:00",
   "channels": {
     "telegram": {
       "subscribers": 17,
@@ -1032,8 +1032,8 @@
       ]
     },
     "max": {
-      "subscribers": 122,
-      "total_views": 1853,
+      "subscribers": 123,
+      "total_views": 1863,
       "daily": [
         {
           "date": "2026-10-23",
@@ -1352,10 +1352,10 @@
         },
         {
           "date": "2026-12-20",
-          "total_views": 1853,
+          "total_views": 1863,
           "new_views": 10,
           "posts": 57,
-          "subscribers": 122
+          "subscribers": 123
         }
       ],
       "posts": [
@@ -1411,14 +1411,14 @@
         {
           "id": "mid.ffffbf5e8117157d01a0fe6ccd7b2b2b",
           "date": "2026-10-02",
-          "views": 26,
+          "views": 27,
           "text": "https://rutube.ru/video/1dce1a567e36ed3f981d1da3d21e9387/",
           "url": "https://max.ru/channel_noroutine/AaD-bM17Kys"
         },
         {
           "id": "mid.ffffbf5e8117157d01a10d71ed6562af",
           "date": "2026-10-05",
-          "views": 24,
+          "views": 25,
           "text": "https://rutube.ru/video/8a274965cba876ebbcb14c74b0aec75e/",
           "url": "https://max.ru/channel_noroutine/AaENce1lYq8"
         },
@@ -1439,7 +1439,7 @@
         {
           "id": "mid.ffffbf5e8117157d01a142ddbec31728",
           "date": "2026-10-16",
-          "views": 17,
+          "views": 18,
           "text": "🚀 5 трендов автоматизации в IT (октябрь 2026)\n\nПроблема: рутина съедает до 30% времени. Вместо фич мы сводим отчеты и от",
           "url": "https://max.ru/channel_noroutine/AaFC3b7DFyg"
         },
@@ -1747,14 +1747,14 @@
         {
           "id": "mid.ffffbf5e8117157d01a27de0e3b9037b",
           "date": "2026-12-16",
-          "views": 69,
+          "views": 71,
           "text": "🤖 Manus — ИИ-агент, который не только отвечает, но и делает.\n\nСегодня я расскажу про полезный инструмент на каждый день.",
           "url": "https://max.ru/channel_noroutine/AaJ94OO5A3s"
         },
         {
           "id": "mid.ffffbf5e8117157d01a2889847dd312a",
           "date": "2026-12-18",
-          "views": 64,
+          "views": 69,
           "text": "🌐 Когда интернет — часть рабочего процесса, роутер тоже часть рабочего места. Нестабильная связь мешает созвонам, облачн",
           "url": "https://max.ru/channel_noroutine/AaKImEfdMSo"
         }

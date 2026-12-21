@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-20T21:15:26+00:00",
+  "updated_at": "2026-12-21T04:41:01+00:00",
   "channels": {
     "telegram": {
       "subscribers": 17,
@@ -322,6 +322,13 @@
         },
         {
           "date": "2026-12-20",
+          "total_views": 3170,
+          "new_views": 0,
+          "posts": 127,
+          "subscribers": 17
+        },
+        {
+          "date": "2026-12-21",
           "total_views": 3170,
           "new_views": 0,
           "posts": 127,
@@ -1354,6 +1361,13 @@
           "date": "2026-12-20",
           "total_views": 1865,
           "new_views": 2,
+          "posts": 57,
+          "subscribers": 125
+        },
+        {
+          "date": "2026-12-21",
+          "total_views": 1865,
+          "new_views": 0,
           "posts": 57,
           "subscribers": 125
         }

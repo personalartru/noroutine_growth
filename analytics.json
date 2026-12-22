@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-22T00:12:01+00:00",
+  "updated_at": "2026-12-22T13:41:35+00:00",
   "channels": {
     "telegram": {
       "subscribers": 17,
@@ -1046,8 +1046,8 @@
       ]
     },
     "max": {
-      "subscribers": 126,
-      "total_views": 1905,
+      "subscribers": 127,
+      "total_views": 1919,
       "daily": [
         {
           "date": "2026-10-23",
@@ -1380,10 +1380,10 @@
         },
         {
           "date": "2026-12-22",
-          "total_views": 1905,
+          "total_views": 1919,
           "new_views": 14,
           "posts": 58,
-          "subscribers": 126
+          "subscribers": 127
         }
       ],
       "posts": [
@@ -1446,7 +1446,7 @@
         {
           "id": "mid.ffffbf5e8117157d01a10d71ed6562af",
           "date": "2026-10-05",
-          "views": 25,
+          "views": 26,
           "text": "https://rutube.ru/video/8a274965cba876ebbcb14c74b0aec75e/",
           "url": "https://max.ru/channel_noroutine/AaENce1lYq8"
         },
@@ -1467,7 +1467,7 @@
         {
           "id": "mid.ffffbf5e8117157d01a142ddbec31728",
           "date": "2026-10-16",
-          "views": 18,
+          "views": 19,
           "text": "🚀 5 трендов автоматизации в IT (октябрь 2026)\n\nПроблема: рутина съедает до 30% времени. Вместо фич мы сводим отчеты и от",
           "url": "https://max.ru/channel_noroutine/AaFC3b7DFyg"
         },
@@ -1621,7 +1621,7 @@
         {
           "id": "mid.ffffbf5e8117157d01a1b1589eb924b1",
           "date": "2026-11-06",
-          "views": 10,
+          "views": 11,
           "text": "🍅 Метод Помидора: как вернуть время себе\n\nРутина часто поглощает наше время, оставляя лишь крошки для креативности и сер",
           "url": "https://max.ru/channel_noroutine/AaGxWJ65JLE"
         },
@@ -1782,14 +1782,14 @@
         {
           "id": "mid.ffffbf5e8117157d01a2889847dd312a",
           "date": "2026-12-18",
-          "views": 72,
+          "views": 74,
           "text": "🌐 Когда интернет — часть рабочего процесса, роутер тоже часть рабочего места. Нестабильная связь мешает созвонам, облачн",
           "url": "https://max.ru/channel_noroutine/AaKImEfdMSo"
         },
         {
           "id": "mid.ffffbf5e8117157d01a2979f2e0f5011",
           "date": "2026-12-21",
-          "views": 34,
+          "views": 43,
           "text": "🔔 Как настроить уведомления о важных событиях на всех устройствах 📅\n\nВ предпраздничной суете легко пропустить важное соб",
           "url": "https://max.ru/channel_noroutine/AaKXny4PUBE"
         }

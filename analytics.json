@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-24T13:29:07+00:00",
+  "updated_at": "2026-12-24T22:35:44+00:00",
   "channels": {
     "telegram": {
       "subscribers": 17,
@@ -1061,7 +1061,7 @@
     },
     "max": {
       "subscribers": 126,
-      "total_views": 1975,
+      "total_views": 1978,
       "daily": [
         {
           "date": "2026-10-23",
@@ -1408,8 +1408,8 @@
         },
         {
           "date": "2026-12-24",
-          "total_views": 1975,
-          "new_views": 8,
+          "total_views": 1978,
+          "new_views": 3,
           "posts": 59,
           "subscribers": 126
         }
@@ -1817,14 +1817,14 @@
         {
           "id": "mid.ffffbf5e8117157d01a2979f2e0f5011",
           "date": "2026-12-21",
-          "views": 54,
+          "views": 55,
           "text": "🔔 Как настроить уведомления о важных событиях на всех устройствах 📅\n\nВ предпраздничной суете легко пропустить важное соб",
           "url": "https://max.ru/channel_noroutine/AaKXny4PUBE"
         },
         {
           "id": "mid.ffffbf5e8117157d01a2a1f2971067f2",
           "date": "2026-12-23",
-          "views": 39,
+          "views": 41,
           "text": "🔐 Безопасность в облаке и с ИИ: как не потерять данные 🛡️\n\nСейчас многие переносят процессы в облако, подключают ИИ-асси",
           "url": "https://max.ru/channel_noroutine/AaKh8pcQZ_I"
         }

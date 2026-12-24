@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23T22:40:58+00:00",
+  "updated_at": "2026-12-24T05:23:57+00:00",
   "channels": {
     "telegram": {
       "subscribers": 17,
@@ -343,6 +343,13 @@
         },
         {
           "date": "2026-12-23",
+          "total_views": 3170,
+          "new_views": 0,
+          "posts": 127,
+          "subscribers": 17
+        },
+        {
+          "date": "2026-12-24",
           "total_views": 3170,
           "new_views": 0,
           "posts": 127,
@@ -1054,7 +1061,7 @@
     },
     "max": {
       "subscribers": 126,
-      "total_views": 1961,
+      "total_views": 1967,
       "daily": [
         {
           "date": "2026-10-23",
@@ -1397,6 +1404,13 @@
           "total_views": 1961,
           "new_views": 15,
           "posts": 58,
+          "subscribers": 126
+        },
+        {
+          "date": "2026-12-24",
+          "total_views": 1967,
+          "new_views": 6,
+          "posts": 59,
           "subscribers": 126
         }
       ],
@@ -1803,14 +1817,14 @@
         {
           "id": "mid.ffffbf5e8117157d01a2979f2e0f5011",
           "date": "2026-12-21",
-          "views": 51,
+          "views": 52,
           "text": "🔔 Как настроить уведомления о важных событиях на всех устройствах 📅\n\nВ предпраздничной суете легко пропустить важное соб",
           "url": "https://max.ru/channel_noroutine/AaKXny4PUBE"
         },
         {
           "id": "mid.ffffbf5e8117157d01a2a1f2971067f2",
           "date": "2026-12-23",
-          "views": 29,
+          "views": 34,
           "text": "🔐 Безопасность в облаке и с ИИ: как не потерять данные 🛡️\n\nСейчас многие переносят процессы в облако, подключают ИИ-асси",
           "url": "https://max.ru/channel_noroutine/AaKh8pcQZ_I"
         }

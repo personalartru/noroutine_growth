@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25T13:18:48+00:00",
+  "updated_at": "2026-12-25T22:35:45+00:00",
   "channels": {
     "telegram": {
       "subscribers": 17,
@@ -1067,8 +1067,8 @@
       ]
     },
     "max": {
-      "subscribers": 125,
-      "total_views": 2008,
+      "subscribers": 126,
+      "total_views": 2023,
       "daily": [
         {
           "date": "2026-10-23",
@@ -1422,10 +1422,10 @@
         },
         {
           "date": "2026-12-25",
-          "total_views": 2008,
-          "new_views": 27,
+          "total_views": 2023,
+          "new_views": 15,
           "posts": 59,
-          "subscribers": 125
+          "subscribers": 126
         }
       ],
       "posts": [
@@ -1502,7 +1502,7 @@
         {
           "id": "mid.ffffbf5e8117157d01a143eec2f6295e",
           "date": "2026-10-16",
-          "views": 10,
+          "views": 11,
           "text": "🚀 Яндекс Трекер: локальное поле в задаче — зачем и как его обновить?\n\nЗачем это нужно? В быстро меняющемся мире автомати",
           "url": "https://max.ru/channel_noroutine/AaFD7sL2KV4"
         },
@@ -1838,14 +1838,14 @@
         {
           "id": "mid.ffffbf5e8117157d01a2a1f2971067f2",
           "date": "2026-12-23",
-          "views": 44,
+          "views": 45,
           "text": "🔐 Безопасность в облаке и с ИИ: как не потерять данные 🛡️\n\nСейчас многие переносят процессы в облако, подключают ИИ-асси",
           "url": "https://max.ru/channel_noroutine/AaKh8pcQZ_I"
         },
         {
           "id": "mid.ffffbf5e8117157d01a2ac57086f77ea",
           "date": "2026-12-25",
-          "views": 17,
+          "views": 30,
           "text": "",
           "url": "https://max.ru/channel_noroutine/AaKsVwhvd-o"
         }

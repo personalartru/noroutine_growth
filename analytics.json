@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25T05:07:22+00:00",
+  "updated_at": "2026-12-25T13:18:48+00:00",
   "channels": {
     "telegram": {
       "subscribers": 17,
@@ -1067,8 +1067,8 @@
       ]
     },
     "max": {
-      "subscribers": 126,
-      "total_views": 1981,
+      "subscribers": 125,
+      "total_views": 2008,
       "daily": [
         {
           "date": "2026-10-23",
@@ -1422,10 +1422,10 @@
         },
         {
           "date": "2026-12-25",
-          "total_views": 1981,
-          "new_views": 3,
+          "total_views": 2008,
+          "new_views": 27,
           "posts": 59,
-          "subscribers": 126
+          "subscribers": 125
         }
       ],
       "posts": [
@@ -1481,14 +1481,14 @@
         {
           "id": "mid.ffffbf5e8117157d01a0fe6ccd7b2b2b",
           "date": "2026-10-02",
-          "views": 27,
+          "views": 28,
           "text": "https://rutube.ru/video/1dce1a567e36ed3f981d1da3d21e9387/",
           "url": "https://max.ru/channel_noroutine/AaD-bM17Kys"
         },
         {
           "id": "mid.ffffbf5e8117157d01a10d71ed6562af",
           "date": "2026-10-05",
-          "views": 27,
+          "views": 28,
           "text": "https://rutube.ru/video/8a274965cba876ebbcb14c74b0aec75e/",
           "url": "https://max.ru/channel_noroutine/AaENce1lYq8"
         },
@@ -1502,14 +1502,14 @@
         {
           "id": "mid.ffffbf5e8117157d01a143eec2f6295e",
           "date": "2026-10-16",
-          "views": 8,
+          "views": 10,
           "text": "🚀 Яндекс Трекер: локальное поле в задаче — зачем и как его обновить?\n\nЗачем это нужно? В быстро меняющемся мире автомати",
           "url": "https://max.ru/channel_noroutine/AaFD7sL2KV4"
         },
         {
           "id": "mid.ffffbf5e8117157d01a142ddbec31728",
           "date": "2026-10-16",
-          "views": 21,
+          "views": 23,
           "text": "🚀 5 трендов автоматизации в IT (октябрь 2026)\n\nПроблема: рутина съедает до 30% времени. Вместо фич мы сводим отчеты и от",
           "url": "https://max.ru/channel_noroutine/AaFC3b7DFyg"
         },
@@ -1663,14 +1663,14 @@
         {
           "id": "mid.ffffbf5e8117157d01a1b1589eb924b1",
           "date": "2026-11-06",
-          "views": 11,
+          "views": 12,
           "text": "🍅 Метод Помидора: как вернуть время себе\n\nРутина часто поглощает наше время, оставляя лишь крошки для креативности и сер",
           "url": "https://max.ru/channel_noroutine/AaGxWJ65JLE"
         },
         {
           "id": "mid.ffffbf5e8117157d01a1c150464450d3",
           "date": "2026-11-09",
-          "views": 7,
+          "views": 8,
           "text": "🔔 Автопризыв в Трекере: чтобы задача точно не осталась без внимания\n\nЗадачи иногда зависают в очереди, и мы теряем время",
           "url": "https://max.ru/channel_noroutine/AaHBUEZEUNM"
         },
@@ -1824,7 +1824,7 @@
         {
           "id": "mid.ffffbf5e8117157d01a2889847dd312a",
           "date": "2026-12-18",
-          "views": 76,
+          "views": 77,
           "text": "🌐 Когда интернет — часть рабочего процесса, роутер тоже часть рабочего места. Нестабильная связь мешает созвонам, облачн",
           "url": "https://max.ru/channel_noroutine/AaKImEfdMSo"
         },
@@ -1838,9 +1838,16 @@
         {
           "id": "mid.ffffbf5e8117157d01a2a1f2971067f2",
           "date": "2026-12-23",
-          "views": 43,
+          "views": 44,
           "text": "🔐 Безопасность в облаке и с ИИ: как не потерять данные 🛡️\n\nСейчас многие переносят процессы в облако, подключают ИИ-асси",
           "url": "https://max.ru/channel_noroutine/AaKh8pcQZ_I"
+        },
+        {
+          "id": "mid.ffffbf5e8117157d01a2ac57086f77ea",
+          "date": "2026-12-25",
+          "views": 17,
+          "text": "",
+          "url": "https://max.ru/channel_noroutine/AaKsVwhvd-o"
         }
       ]
     }

@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25T22:35:45+00:00",
+  "updated_at": "2026-12-26T05:05:23+00:00",
   "channels": {
     "telegram": {
       "subscribers": 17,
@@ -357,6 +357,13 @@
         },
         {
           "date": "2026-12-25",
+          "total_views": 3170,
+          "new_views": 0,
+          "posts": 127,
+          "subscribers": 17
+        },
+        {
+          "date": "2026-12-26",
           "total_views": 3170,
           "new_views": 0,
           "posts": 127,
@@ -1068,7 +1075,7 @@
     },
     "max": {
       "subscribers": 126,
-      "total_views": 2023,
+      "total_views": 2027,
       "daily": [
         {
           "date": "2026-10-23",
@@ -1425,6 +1432,13 @@
           "total_views": 2023,
           "new_views": 15,
           "posts": 59,
+          "subscribers": 126
+        },
+        {
+          "date": "2026-12-26",
+          "total_views": 2027,
+          "new_views": 4,
+          "posts": 60,
           "subscribers": 126
         }
       ],
@@ -1838,14 +1852,14 @@
         {
           "id": "mid.ffffbf5e8117157d01a2a1f2971067f2",
           "date": "2026-12-23",
-          "views": 45,
+          "views": 46,
           "text": "🔐 Безопасность в облаке и с ИИ: как не потерять данные 🛡️\n\nСейчас многие переносят процессы в облако, подключают ИИ-асси",
           "url": "https://max.ru/channel_noroutine/AaKh8pcQZ_I"
         },
         {
           "id": "mid.ffffbf5e8117157d01a2ac57086f77ea",
           "date": "2026-12-25",
-          "views": 30,
+          "views": 33,
           "text": "",
           "url": "https://max.ru/channel_noroutine/AaKsVwhvd-o"
         }

@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-26T12:38:49+00:00",
+  "updated_at": "2026-12-26T21:31:41+00:00",
   "channels": {
     "telegram": {
       "subscribers": 17,
@@ -1075,7 +1075,7 @@
     },
     "max": {
       "subscribers": 126,
-      "total_views": 2038,
+      "total_views": 2063,
       "daily": [
         {
           "date": "2026-10-23",
@@ -1436,8 +1436,8 @@
         },
         {
           "date": "2026-12-26",
-          "total_views": 2038,
-          "new_views": 11,
+          "total_views": 2063,
+          "new_views": 25,
           "posts": 60,
           "subscribers": 126
         }
@@ -1516,14 +1516,14 @@
         {
           "id": "mid.ffffbf5e8117157d01a143eec2f6295e",
           "date": "2026-10-16",
-          "views": 11,
+          "views": 12,
           "text": "🚀 Яндекс Трекер: локальное поле в задаче — зачем и как его обновить?\n\nЗачем это нужно? В быстро меняющемся мире автомати",
           "url": "https://max.ru/channel_noroutine/AaFD7sL2KV4"
         },
         {
           "id": "mid.ffffbf5e8117157d01a142ddbec31728",
           "date": "2026-10-16",
-          "views": 23,
+          "views": 24,
           "text": "🚀 5 трендов автоматизации в IT (октябрь 2026)\n\nПроблема: рутина съедает до 30% времени. Вместо фич мы сводим отчеты и от",
           "url": "https://max.ru/channel_noroutine/AaFC3b7DFyg"
         },
@@ -1845,21 +1845,21 @@
         {
           "id": "mid.ffffbf5e8117157d01a2979f2e0f5011",
           "date": "2026-12-21",
-          "views": 56,
+          "views": 57,
           "text": "🔔 Как настроить уведомления о важных событиях на всех устройствах 📅\n\nВ предпраздничной суете легко пропустить важное соб",
           "url": "https://max.ru/channel_noroutine/AaKXny4PUBE"
         },
         {
           "id": "mid.ffffbf5e8117157d01a2a1f2971067f2",
           "date": "2026-12-23",
-          "views": 48,
+          "views": 52,
           "text": "🔐 Безопасность в облаке и с ИИ: как не потерять данные 🛡️\n\nСейчас многие переносят процессы в облако, подключают ИИ-асси",
           "url": "https://max.ru/channel_noroutine/AaKh8pcQZ_I"
         },
         {
           "id": "mid.ffffbf5e8117157d01a2ac57086f77ea",
           "date": "2026-12-25",
-          "views": 41,
+          "views": 59,
           "text": "",
           "url": "https://max.ru/channel_noroutine/AaKsVwhvd-o"
         }

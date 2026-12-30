@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-30T05:31:26+00:00",
+  "updated_at": "2026-12-30T13:51:17+00:00",
   "channels": {
     "telegram": {
       "subscribers": 17,
@@ -393,7 +393,7 @@
         {
           "date": "2026-12-30",
           "total_views": 3177,
-          "new_views": 1,
+          "new_views": 0,
           "posts": 127,
           "subscribers": 17
         }
@@ -1103,7 +1103,7 @@
     },
     "max": {
       "subscribers": 126,
-      "total_views": 2149,
+      "total_views": 2158,
       "daily": [
         {
           "date": "2026-10-23",
@@ -1492,8 +1492,8 @@
         },
         {
           "date": "2026-12-30",
-          "total_views": 2149,
-          "new_views": 8,
+          "total_views": 2158,
+          "new_views": 9,
           "posts": 61,
           "subscribers": 126
         }
@@ -1565,7 +1565,7 @@
         {
           "id": "mid.ffffbf5e8117157d01a1446ab2321551",
           "date": "2026-10-16",
-          "views": 10,
+          "views": 11,
           "text": "🔒 Как обезопасить данные на облачных хранилищах?\n\nСбой в Яндекс Облаке и Яндекс Диске стал настоящим испытанием для мног",
           "url": "https://max.ru/channel_noroutine/AaFEarIyFVE"
         },
@@ -1586,7 +1586,7 @@
         {
           "id": "mid.ffffbf5e8117157d01a14a33ed01474a",
           "date": "2026-10-17",
-          "views": 9,
+          "views": 10,
           "text": "🚀 OpenCode: автоматизация процессов на максимум!\n\nВремя — это самый ценный ресурс для IT-команд и digital-агентств. Авто",
           "url": "https://max.ru/channel_noroutine/AaFKM-0BR0o"
         },
@@ -1915,14 +1915,14 @@
         {
           "id": "mid.ffffbf5e8117157d01a2ac57086f77ea",
           "date": "2026-12-25",
-          "views": 88,
+          "views": 89,
           "text": "",
           "url": "https://max.ru/channel_noroutine/AaKsVwhvd-o"
         },
         {
           "id": "mid.ffffbf5e8117157d01a2c0e224fb17f9",
           "date": "2026-12-29",
-          "views": 39,
+          "views": 45,
           "text": "🎉 Основные техники работы с промптами: топ‑5 для быстрого результата\n\nЗнакомая ситуация: ты пишешь в чат «сделай красиво",
           "url": "https://max.ru/channel_noroutine/AaLA4iT7F_k"
         }

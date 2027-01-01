@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01T14:42:16+00:00",
+  "updated_at": "2027-01-01T23:23:09+00:00",
   "channels": {
     "telegram": {
       "subscribers": 17,
@@ -1116,8 +1116,8 @@
       ]
     },
     "max": {
-      "subscribers": 127,
-      "total_views": 2179,
+      "subscribers": 126,
+      "total_views": 2185,
       "daily": [
         {
           "date": "2026-10-23",
@@ -1520,10 +1520,10 @@
         },
         {
           "date": "2027-01-01",
-          "total_views": 2179,
-          "new_views": 2,
+          "total_views": 2185,
+          "new_views": 6,
           "posts": 61,
-          "subscribers": 127
+          "subscribers": 126
         }
       ],
       "posts": [
@@ -1593,7 +1593,7 @@
         {
           "id": "mid.ffffbf5e8117157d01a1446ab2321551",
           "date": "2026-10-16",
-          "views": 11,
+          "views": 12,
           "text": "🔒 Как обезопасить данные на облачных хранилищах?\n\nСбой в Яндекс Облаке и Яндекс Диске стал настоящим испытанием для мног",
           "url": "https://max.ru/channel_noroutine/AaFEarIyFVE"
         },
@@ -1649,14 +1649,14 @@
         {
           "id": "mid.ffffbf5e8117157d01a15f46f61448bb",
           "date": "2026-10-21",
-          "views": 12,
+          "views": 13,
           "text": "💬 Вопрос аудитории\n\nЧто у вас сейчас автоматизировано, а что всё ещё делается руками каждый день?\n\nНапишите в комментари",
           "url": "https://max.ru/channel_noroutine/AaFfRvYUSLs"
         },
         {
           "id": "mid.ffffbf5e8117157d01a15f46f17f5846",
           "date": "2026-10-21",
-          "views": 10,
+          "views": 11,
           "text": "📦 5 готовых n8n-воркфлоу — бесплатно\n\nВнутри:\n1. Яндекс Трекер: вебхук → новая задача\n2. Яндекс Трекер: автоназначение о",
           "url": "https://max.ru/channel_noroutine/AaFfRvF_WEY"
         },
@@ -1670,21 +1670,21 @@
         {
           "id": "mid.ffffbf5e8117157d01a15f46e97e6924",
           "date": "2026-10-21",
-          "views": 9,
+          "views": 10,
           "text": "⏱ Кейс: заявки из Яндекс Форм больше не заводятся руками\n\nБыло: 3 часа в неделю — сотрудник переносил ответы из формы в ",
           "url": "https://max.ru/channel_noroutine/AaFfRul-aSQ"
         },
         {
           "id": "mid.ffffbf5e8117157d01a15f46e31339b3",
           "date": "2026-10-21",
-          "views": 12,
+          "views": 13,
           "text": "🚀 No ! Routine — автоматизация рутины в digital и проектных командах\n\nЗдесь разбираю, как убрать ручные операции из рабо",
           "url": "https://max.ru/channel_noroutine/AaFfRuMTObM"
         },
         {
           "id": "mid.ffffbf5e8117157d01a163ab01931306",
           "date": "2026-10-22",
-          "views": 13,
+          "views": 14,
           "text": "🚀 Как измерить эффективность автоматизации\n\nПроблема: Сколько времени уходит на рутинные задачи, а в итоге мы всё равно ",
           "url": "https://max.ru/channel_noroutine/AaFjqwGTEwY"
         },

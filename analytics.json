@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01T23:23:09+00:00",
+  "updated_at": "2027-01-02T05:22:56+00:00",
   "channels": {
     "telegram": {
       "subscribers": 17,
@@ -406,6 +406,13 @@
         },
         {
           "date": "2027-01-01",
+          "total_views": 3177,
+          "new_views": 0,
+          "posts": 127,
+          "subscribers": 17
+        },
+        {
+          "date": "2027-01-02",
           "total_views": 3177,
           "new_views": 0,
           "posts": 127,
@@ -1117,7 +1124,7 @@
     },
     "max": {
       "subscribers": 126,
-      "total_views": 2185,
+      "total_views": 2187,
       "daily": [
         {
           "date": "2026-10-23",
@@ -1522,6 +1529,13 @@
           "date": "2027-01-01",
           "total_views": 2185,
           "new_views": 6,
+          "posts": 61,
+          "subscribers": 126
+        },
+        {
+          "date": "2027-01-02",
+          "total_views": 2187,
+          "new_views": 2,
           "posts": 61,
           "subscribers": 126
         }
@@ -1943,14 +1957,14 @@
         {
           "id": "mid.ffffbf5e8117157d01a2ac57086f77ea",
           "date": "2026-12-25",
-          "views": 97,
+          "views": 98,
           "text": "",
           "url": "https://max.ru/channel_noroutine/AaKsVwhvd-o"
         },
         {
           "id": "mid.ffffbf5e8117157d01a2c0e224fb17f9",
           "date": "2026-12-29",
-          "views": 54,
+          "views": 55,
           "text": "🎉 Основные техники работы с промптами: топ‑5 для быстрого результата\n\nЗнакомая ситуация: ты пишешь в чат «сделай красиво",
           "url": "https://max.ru/channel_noroutine/AaLA4iT7F_k"
         }
